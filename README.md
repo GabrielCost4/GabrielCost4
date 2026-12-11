@@ -1,54 +1,70 @@
-# Gabriel Costa - **`Backend Developer | .NET & Applied AI`**
+# **`Software Developer | .NET & Applied AI`**
 
-## <img src="https://cdn.jsdelivr.net/gh/lipis/flag-icons/flags/4x3/br.svg" width="25" alt="Brasil"> Português
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Desenvolvedor de Software e graduando em Engenharia de Software.
+<h2 align="left">
+  <img src="https://cdn.jsdelivr.net/gh/lipis/flag-icons/flags/4x3/br.svg" width="25" alt="Brasil">
+  Português
+</h2>
 
-Conhecimento sólido no ecossistema **C# e .NET**, com experiência em ASP.NET Core, Entity Framework Core, Angular, TypeScript e bancos de dados relacionais.
+<p>Desenvolvedor de Software e graduando em Engenharia de Software.</p>
 
-Atuo no desenvolvimento de aplicações corporativas, APIs REST, modelagem de dados e segurança de software, aplicando conceitos como **Clean Architecture, CQRS e Clean Code**.
+<p>Conhecimento sólido no ecossistema <strong>C# e .NET</strong>, com experiência em ASP.NET Core, Entity Framework Core, Angular, TypeScript e bancos de dados relacionais.</p>
 
-Também desenvolvo agentes de **Inteligência Artificial em Python**, utilizando LLMs, RAG, Tool Calling, modelos multimodais e integração com APIs externas.
+<p>Atuo no desenvolvimento de aplicações corporativas, APIs REST, modelagem de dados e segurança de software, aplicando conceitos como <strong>Clean Architecture, CQRS e Clean Code</strong>.</p>
 
-Meu foco está em pensamento computacional, arquitetura de software, modelagem de soluções, qualidade de código e fundamentos de testes unitários, aliado ao desenvolvimento assistido por IA, com validação técnica e revisão de código.
+<p>Também desenvolvo agentes de <strong>Inteligência Artificial em Python</strong>, utilizando LLMs, RAG, Tool Calling, modelos multimodais e integração com APIs externas.</p>
 
-Possuo interesse em **DevOps e infraestrutura**, aprofundando meus conhecimentos em Docker, RabbitMQ, CI/CD, GitHub Actions e ambientes de produção.
+<p>Meu foco está em pensamento computacional, arquitetura de software, modelagem de soluções, qualidade de código e fundamentos de testes unitários, aliado ao desenvolvimento assistido por IA, com validação técnica e revisão de código.</p>
 
+<p>Possuo interesse em <strong>DevOps e infraestrutura</strong>, aprofundando meus conhecimentos em Docker, RabbitMQ, CI/CD, GitHub Actions e ambientes de produção.</p>
 
-## <img src="https://cdn.jsdelivr.net/gh/lipis/flag-icons/flags/4x3/us.svg" width="25" alt="Estados Unidos"> English
+</td>
+<td width="50%" valign="top">
 
-Software Developer and pursuing a Bachelor's degree in Software Engineering.
+<h2 align="left">
+  <img src="https://cdn.jsdelivr.net/gh/lipis/flag-icons/flags/4x3/us.svg" width="25" alt="Estados Unidos">
+  English
+</h2>
 
-Strong knowledge of the **C# and .NET ecosystem**, with experience in ASP.NET Core, Entity Framework Core, Angular, TypeScript, and relational databases.
+<p>Software Developer and pursuing a Bachelor's degree in Software Engineering.</p>
 
-I work on enterprise applications, REST APIs, data modeling, and software security, applying concepts such as **Clean Architecture, CQRS, and Clean Code**.
+<p>Strong knowledge of the <strong>C# and .NET ecosystem</strong>, with experience in ASP.NET Core, Entity Framework Core, Angular, TypeScript, and relational databases.</p>
 
-I also develop **AI agents using Python**, leveraging LLMs, RAG, Tool Calling, multimodal models, and external API integrations.
+<p>I work on enterprise applications, REST APIs, data modeling, and software security, applying concepts such as <strong>Clean Architecture, CQRS, and Clean Code</strong>.</p>
 
-My focus is on computational thinking, software architecture, solution modeling, code quality, and unit testing fundamentals, combined with AI-assisted development, technical validation, and code review.
+<p>I also develop <strong>AI agents using Python</strong>, leveraging LLMs, RAG, Tool Calling, multimodal models, and external API integrations.</p>
 
-I'm interested in **DevOps and software infrastructure**, continuously expanding my knowledge of Docker, RabbitMQ, CI/CD, GitHub Actions, and production environments.
+<p>My focus is on computational thinking, software architecture, solution modeling, code quality, and unit testing fundamentals, combined with AI-assisted development, technical validation, and code review.</p>
 
----
+<p>I'm interested in <strong>DevOps and software infrastructure</strong>, continuously expanding my knowledge of Docker, RabbitMQ, CI/CD, GitHub Actions, and production environments.</p>
 
-### 🧰 Languages and Tools | Linguagens e Ferramentas
+</td>
+</tr>
+</table>
 
-**Backend**
+<h2 align="left">🧰 Languages and Tools | Linguagens e Ferramentas</h2>
 
-[![Backend](https://skillicons.dev/icons?i=cs,dotnet,py,fastapi)](https://skillicons.dev)
+<p align="left">
+  <strong>Backend & Frontend</strong>
+</p>
 
-**Frontend**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,angular,ts,html,css&theme=dark&perline=8" alt="Backend and Frontend">
+</p>
 
-[![Frontend](https://skillicons.dev/icons?i=angular,ts,html,css)](https://skillicons.dev)
+<p align="left">
+  <strong>Databases, DevOps & Infrastructure</strong>
+</p>
 
-**Databases**
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,sqlserver,docker,git,github,githubactions&theme=dark&perline=7" alt="Databases, DevOps and Infrastructure">
+</p>
 
-[![Databases](https://go-skill-icons.vercel.app/api/icons?i=postgres,sqlserver)](https://github.com/LelouchFR/skill-icons)
+<h2 align="left">📫 Connect with me | Contato</h2>
 
-**DevOps & Infrastructure**
-
-[![DevOps](https://skillicons.dev/icons?i=docker,rabbitmq,git,github,githubactions)](https://skillicons.dev)
-
-### 📫 Connect with me | Contato
-
-<a href="https://www.linkedin.com/in/gabriel-costa-domiciano-a18a2a325/"><img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:gabrieldomiciano.pro@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Gmail"></a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/gabriel-costa-domiciano-a18a2a325/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:gabrieldomiciano.pro@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Gmail"></a>
+</p>
