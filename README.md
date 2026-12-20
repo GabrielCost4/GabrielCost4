@@ -1,4 +1,4 @@
-# **`Software Developer | .NET & Applied AI`**
+# **`Software Enginner | .NET & Applied AI`**
 
 <table>
 <tr>
@@ -29,7 +29,7 @@
   English
 </h2>
 
-<p>Software Developer and pursuing a Bachelor's degree in Software Engineering.</p>
+<p>Software Enginner and pursuing a Bachelor's degree in Software Engineering.</p>
 
 <p>Strong knowledge of the <strong>C# and .NET ecosystem</strong>, with experience in ASP.NET Core, Entity Framework Core, Angular, TypeScript, and relational databases.</p>
 
