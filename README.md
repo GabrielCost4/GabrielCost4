@@ -56,11 +56,15 @@
 </p>
 
 <p align="left">
-  <strong>Databases, DevOps & Infrastructure</strong>
+  <strong>Databases, DevOps, Infrastructure & Tools</strong>
 </p>
 
 <p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,sqlserver,docker,git,github,githubactions&theme=dark&perline=7" alt="Databases, DevOps and Infrastructure">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SQL Server">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions&theme=dark" height="48" alt="DevOps and Infrastructure">
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/codex-color.svg" width="48" height="48" alt="OpenAI Codex">
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/antigravity-color.svg" width="48" height="48" alt="Google Antigravity">
 </p>
 
 <h2 align="left">📫 Connect with me | Contato</h2>
